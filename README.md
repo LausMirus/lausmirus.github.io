@@ -7,3 +7,8 @@ however anyone can open my personal page,there is no restriction for that...🫠
 .
 .
 maintanance ongoing 🙂
+
+current loads:- 
+
+  + added js-node as obsidian style
+  + single file website 
